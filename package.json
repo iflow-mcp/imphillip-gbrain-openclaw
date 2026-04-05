@@ -5,8 +5,12 @@
   "type": "module",
   "license": "MIT",
   "author": "Garry Tan (spec and architecture)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/imphillip/gbrain-openclaw"
+  },
   "contributors": [
-    "Phillip Wu <phillip@aclaw.ai> (implementation and OpenClaw adaptation)"
+    "Phillip Wu <phillip@aclaw.ai> (https://github.com/imphillip)"
   ],
   "scripts": {
     "dev": "bun run src/cli.ts",

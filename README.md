@@ -63,7 +63,7 @@ OpenClaw routes conversations across 20+ channels (Telegram, WhatsApp, Slack, iM
 
 ```bash
 # Clone and build
-git clone https://github.com/garrytan/gbrain
+git clone https://github.com/imphillip/gbrain-openclaw
 cd gbrain
 bun install
 bun build --compile --outfile bin/gbrain src/cli.ts
@@ -304,6 +304,6 @@ MIT
 
 **Spec and architecture** — [Garry Tan](https://github.com/garrytan), [GBrain.md](https://gist.github.com/garrytan/49c88e83cf8d7ae95e087426368809cb)
 
-**Implementation and OpenClaw adaptation** — Phillip Wu · [𝕏](https://x.com/phillip_fc) · phillip@aclaw.ai
+**Implementation and OpenClaw adaptation** — [Phillip Wu](https://github.com/imphillip) · [𝕏](https://x.com/phillip_fc) · phillip@aclaw.ai
 
 Built for [OpenClaw](https://openclaw.ai).
