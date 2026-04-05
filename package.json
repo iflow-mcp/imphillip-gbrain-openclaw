@@ -6,7 +6,7 @@
   "license": "MIT",
   "author": "Garry Tan (spec and architecture)",
   "contributors": [
-    "Phillip Wu <phillip@openclaw.ai> (implementation and OpenClaw adaptation)"
+    "Phillip Wu <phillip@aclaw.ai> (implementation and OpenClaw adaptation)"
   ],
   "scripts": {
     "dev": "bun run src/cli.ts",
