@@ -3,7 +3,7 @@
 ## Getting started
 
 ```bash
-git clone https://github.com/garrytan/gbrain-openclaw
+git clone https://github.com/imphillip/gbrain-openclaw
 cd gbrain-openclaw
 bun install
 bun test
