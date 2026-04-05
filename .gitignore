@@ -1,0 +1,43 @@
+# dependencies
+node_modules/
+
+# compiled binary
+bin/gbrain
+
+# brain database files (user data, never commit)
+*.db
+*.db-wal
+*.db-shm
+
+# build output
+out/
+dist/
+*.tgz
+
+# test coverage
+coverage/
+*.lcov
+
+# logs
+logs/
+*.log
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# environment variables
+.env
+.env.*
+!.env.example
+
+# caches
+.eslintcache
+.cache
+*.tsbuildinfo
+
+# editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store

@@ -1,0 +1,21 @@
+{
+  "name": "gbrain-openclaw",
+  "version": "0.1.0",
+  "description": "Personal knowledge brain for OpenClaw — SQLite + FTS5 + vector embeddings, MCP-native",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "bun run src/cli.ts",
+    "build": "bun build --compile --outfile bin/gbrain src/cli.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "gray-matter": "^4.0.3",
+    "yaml": "^2.8.3"
+  }
+}
