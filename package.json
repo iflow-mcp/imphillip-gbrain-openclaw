@@ -4,6 +4,10 @@
   "description": "Personal knowledge brain for OpenClaw — SQLite + FTS5 + vector embeddings, MCP-native",
   "type": "module",
   "license": "MIT",
+  "author": "Garry Tan (spec and architecture)",
+  "contributors": [
+    "Phillip Wu <phillip@openclaw.ai> (implementation and OpenClaw adaptation)"
+  ],
   "scripts": {
     "dev": "bun run src/cli.ts",
     "build": "bun build --compile --outfile bin/gbrain src/cli.ts",

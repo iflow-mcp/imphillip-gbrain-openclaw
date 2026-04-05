@@ -302,5 +302,8 @@ MIT
 
 ## Credits
 
-Spec and architecture by [Garry Tan](https://github.com/garrytan) — [GBrain.md](https://gist.github.com/garrytan/49c88e83cf8d7ae95e087426368809cb).
+**Spec and architecture** — [Garry Tan](https://github.com/garrytan), [GBrain.md](https://gist.github.com/garrytan/49c88e83cf8d7ae95e087426368809cb)
+
+**Implementation and OpenClaw adaptation** — [Phillip Wu](https://github.com/xiaodanwu)
+
 Built for [OpenClaw](https://openclaw.ai).
