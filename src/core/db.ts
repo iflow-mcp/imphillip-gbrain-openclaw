@@ -1,19 +1,32 @@
-import { Database } from "bun:sqlite";
+import { getDatabase } from "./sqlite-init.js";
+
 import { existsSync } from "fs";
 
-let _db: Database | null = null;
+let _db: any = null;
+let _dbInitPromise: Promise<any> | null = null;
 
-export function getDb(path?: string): Database {
+export async function getDb(path?: string): Promise<any> {
   if (_db) return _db;
-  const defaultPath = `${process.env.HOME ?? "~"}/.openclaw/brain.db`;
-  const dbPath = path ?? process.env.GBRAIN_DB ?? defaultPath;
-  _db = new Database(dbPath, { create: true });
-  _db.exec("PRAGMA journal_mode = WAL");
-  _db.exec("PRAGMA foreign_keys = ON");
-  return _db;
+  
+  if (_dbInitPromise) {
+    return _dbInitPromise;
+  }
+  
+  _dbInitPromise = (async () => {
+    const Database = await getDatabase();
+    
+    const defaultPath = `${process.env.HOME ?? "~"}/.openclaw/brain.db`;
+    const dbPath = path ?? process.env.GBRAIN_DB ?? defaultPath;
+    _db = new Database(dbPath);
+    _db.exec("PRAGMA journal_mode = WAL");
+    _db.exec("PRAGMA foreign_keys = ON");
+    return _db;
+  })();
+  
+  return _dbInitPromise;
 }
 
-export function initSchema(db: Database): void {
+export function initSchema(db: any): void {
   db.exec(`
     CREATE TABLE IF NOT EXISTS pages (
       id            INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -136,7 +149,7 @@ export function initSchema(db: Database): void {
   `);
 }
 
-export function resolveSlug(db: Database, slugOrTitle: string): number | null {
+export function resolveSlug(db: any, slugOrTitle: string): number | null {
   // Try exact slug match
   const bySlug = db.query<{ id: number }, [string]>(
     "SELECT id FROM pages WHERE slug = ?"
